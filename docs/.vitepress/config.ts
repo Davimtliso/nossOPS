@@ -24,9 +24,9 @@ export default {
   },
   base: "/nossOPS/",
   lang: "pt-BR",
-  title: "Megathread Pirata - Links, sites e ferramentas",
+  title: "Megathread Pirata para donos de ps",
   description:
-    "Esta megathread tem como objetivo atuar como uma valiosa fonte para explorar uma ampla gama de recursos excepcionais, incluindo sites, aplicativos, ferramentas, etc.",
+    "Esta megathread tem como objetivo atuar como uma valiosa fonte para explorar uma ampla gama de recursos excepcionais.",
   ignoreDeadLinks: true,
   cleanUrls: true,
   lastUpdated: true,
@@ -51,7 +51,7 @@ export default {
     socialLinks: [
       {
         icon: "github",
-        link: "https://github.com/piratarialink/megathread_pirata",
+        link: "https://github.com/Davimtliso/nossOPS",
       },
     ],
     // Sidebar
@@ -134,7 +134,7 @@ export default {
       next: false,
     },
     footer: {
-      message: "Made in Brazil by c/Pirataria",
+      message: "Made in Brazil by c/nossOPS",
     },
     markdown: {
       attrs: false,
@@ -146,6 +146,6 @@ export default {
     sidebarMenuLabel: "Menu",
   },
   sitemap: {
-    hostname: "https://pirataria.link",
+    hostname: "nossOPS",
   },
 };
