@@ -22,7 +22,7 @@ export default {
   vite: {
     plugins: [OramaPlugin()],
   },
-  base: "/",
+  base: "/nossOPS/",
   lang: "pt-BR",
   title: "Megathread Pirata - Links, sites e ferramentas",
   description:
@@ -32,7 +32,7 @@ export default {
   lastUpdated: true,
   externalLinkIcon: true,
   themeConfig: {
-    domain: "pirataria.link",
+    domain: "nossOPS",
     lastUpdatedText: "Última atualização em",
     logo: "/logo.svg",
     siteTitle: "Pirataria.link",
