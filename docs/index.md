@@ -1,37 +1,41 @@
+
 ---
 layout: home
 
-# Hero section
 hero:
-  name: Megathread
-  text: Pirata
-  image:
-    src: /logo.svg
-  tagline: Uma fonte valiosa de recursos excepcionais
+  name: nossOPS
+  text: PS4 Homebrew Megathread
+  tagline: Seu índice de ferramentas, aplicativos, recursos e conhecimento sobre o PlayStation 4.
   actions:
     - theme: brand
-      text: Explorar
+      text: Explorar megathread
       link: /inicio
     - theme: alt
-      text: Contribuir
-      link: https://github.com/piratarialink/megathread_pirata
+      text: Ver no GitHub
+      link: https://github.com/Davimtliso/nossOPS
 
-# Features section
 features:
-  - icon: ⭐
-    title: Marque essa URL como favorito
-    details: É fundamental salvar essa URL, pois ela servirá como uma bússola para onde nossos navios estão atracados no momento.
-  - icon: ⚠️
-    title: Aviso!
-    details: Na Megathread, links confiáveis que antes eram seguros podem ocasionalmente se tornar perigosos. Sempre tenham cuidado ao navegar nos mares.
-  - icon:
-      dark: /lemmy_244210.svg
-      light: /lemmy_244210.svg
-    title: Comunidade no Lemmy
-    details: O Lemmy é uma rede social altamente confiável imune a ataques de DMCA. Estilo Reddit.
-    link: "https://lemmy.dbzer0.com/c/pirataria"
-  - icon: 📣
-    title: Grupos do Telegram
-    details: Nos grupos do telegram temos mais de 2 mil pessoas compartilhando conteúdo e trocando informações e dicas.
-    link: "https://pirataria.link/sites-geral#%F0%9F%93%A3-no-telegram"
+  - icon: 🎮
+    title: Desbloqueio e firmware
+    details: Informações sobre firmwares, compatibilidade e projetos de desbloqueio do PS4.
+
+  - icon: 🧰
+    title: Homebrew e ferramentas
+    details: Aplicativos, utilitários, payloads e projetos da comunidade.
+
+  - icon: 💿
+    title: Jogos e homebrew
+    details: Jogos homebrew, projetos independentes e recursos para organizar sua biblioteca.
+
+  - icon: 🎨
+    title: Mods e personalização
+    details: Temas, mods, traduções e personalização do console.
+
+  - icon: 📚
+    title: Tutoriais e guias
+    details: Guias para iniciantes, configurações e solução de problemas.
+
+  - icon: 🛡️
+    title: Segurança e compatibilidade
+    details: Cuidados com arquivos, verificação de fontes e informações de compatibilidade.
 ---
