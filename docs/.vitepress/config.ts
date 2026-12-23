@@ -146,6 +146,6 @@ export default {
     sidebarMenuLabel: "Menu",
   },
   sitemap: {
-    hostname: "nossOPS",
+    hostname: "https://davimtliso.github.io",
   },
 };
