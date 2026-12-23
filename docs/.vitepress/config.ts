@@ -34,8 +34,8 @@ export default {
   themeConfig: {
     domain: "nossOPS",
     lastUpdatedText: "Última atualização em",
-    logo: "/logo.svg",
-    siteTitle: "Pirataria.link",
+    logo: "/nossOPS/logo.svg",
+    siteTitle: "nossOPS",
     // Navbar Link
     nav: [
       {
